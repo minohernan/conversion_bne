@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Archivos BNE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Conversor de Archivos BNE</h1>
+        <p>Seleccione el archivo de texto que desea procesar y convertir.</p>
+
+        <form id="upload-form" enctype="multipart/form-data">
+            <div class="input-group">
+                <input type="file" id="archivo" name="archivo" required>
+                <label for="archivo" class="file-label">Seleccionar archivo</label>
+            </div>
+            <button type="submit" class="btn">Procesar Archivo</button>
+        </form>
+
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Procesando, por favor espere...</p>
+        </div>
+
+        <div id="results" class="hidden">
+            <!-- Los resultados se insertarán aquí dinámicamente -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
